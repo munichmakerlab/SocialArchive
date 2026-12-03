@@ -1,5 +1,42 @@
 [
   {
+    "id": "mastodon-117715899787375644",
+    "published_at": "2026-12-02T09:01:22.305000Z",
+    "updated_at": "2026-12-02T09:01:24.162000Z",
+    "text": "December is here, and we're wrapping up the year with a mix of meetups, workshops, and community events at Munich Maker Lab.🎄 Whether you're finishing a project before the holidays or looking for inspiration for the year ahead, there's still plenty happening at the lab.\nWe wish everyone a creative and enjoyable holiday season, and we look forward to seeing you at the lab throughout December.\n#makerspace #openworkshop #MunichMakerLab #MuMaLab #DIYMunich #holidaymakers #3dprinting #robotics",
+    "html": "<p>December is here, and we&#39;re wrapping up the year with a mix of meetups, workshops, and community events at Munich Maker Lab.🎄 <br />Whether you&#39;re finishing a project before the holidays or looking for inspiration for the year ahead, there&#39;s still plenty happening at the lab.</p><p>We wish everyone a creative and enjoyable holiday season, and we look forward to seeing you at the lab throughout December.</p><p><a href=\"https://chaos.social/tags/makerspace\" class=\"mention hashtag\" rel=\"tag\">#<span>makerspace</span></a> <a href=\"https://chaos.social/tags/openworkshop\" class=\"mention hashtag\" rel=\"tag\">#<span>openworkshop</span></a> <a href=\"https://chaos.social/tags/MunichMakerLab\" class=\"mention hashtag\" rel=\"tag\">#<span>MunichMakerLab</span></a> <a href=\"https://chaos.social/tags/MuMaLab\" class=\"mention hashtag\" rel=\"tag\">#<span>MuMaLab</span></a> <a href=\"https://chaos.social/tags/DIYMunich\" class=\"mention hashtag\" rel=\"tag\">#<span>DIYMunich</span></a> <a href=\"https://chaos.social/tags/holidaymakers\" class=\"mention hashtag\" rel=\"tag\">#<span>holidaymakers</span></a> <a href=\"https://chaos.social/tags/3dprinting\" class=\"mention hashtag\" rel=\"tag\">#<span>3dprinting</span></a> <a href=\"https://chaos.social/tags/robotics\" class=\"mention hashtag\" rel=\"tag\">#<span>robotics</span></a></p>",
+    "sources": [
+      {
+        "platform": "mastodon",
+        "id": "117715899787375644",
+        "url": "https://chaos.social/@munichmakerlab/117715899787375644"
+      },
+      {
+        "platform": "bluesky",
+        "id": "3n3ofll6pqv22",
+        "url": "https://bsky.app/profile/munichmakerlab.bsky.social/post/3n3ofll6pqv22"
+      }
+    ],
+    "media": [
+      {
+        "type": "image",
+        "url": "https://posts.munichmakerlab.de/media/mastodon-117715899787375644/00.png",
+        "original_url": "https://assets.chaos.social/media_attachments/files/117/715/899/702/873/982/original/b151d818d82537b1.png",
+        "alt": null
+      }
+    ],
+    "tags": [
+      "makerspace",
+      "openworkshop",
+      "munichmakerlab",
+      "mumalab",
+      "diymunich",
+      "holidaymakers",
+      "3dprinting",
+      "robotics"
+    ]
+  },
+  {
     "id": "mastodon-117541898934331993",
     "published_at": "2026-11-01T15:30:38.475000Z",
     "updated_at": "2026-11-01T15:30:42.322000Z",
@@ -774,46 +811,6 @@
       "portal2",
       "midi",
       "raspberrypi"
-    ]
-  },
-  {
-    "id": "mastodon-117208589338269532",
-    "published_at": "2026-09-03T18:45:26.446000Z",
-    "updated_at": "2026-09-03T18:45:41.031000Z",
-    "text": "One of our members built a 3D printed Battle/Death Racer. If you haven't heard of them: Death Racers are small motorized vehicles where the goal is to knock the hat off the other rider's figure. The more racers, the better the duels.\nNow he just needs a few more makers to build their own so the battles can finally begin.\n#hackerspace #makerspace #openworkshop #MunichMakerLab #MuMaLab #Kreativquartier #Kreativlabor #DIYMunich #3dprinting #deathracing #robotcombat",
-    "html": "<p>One of our members built a 3D printed Battle/Death Racer. If you haven&#39;t heard of them: Death Racers are small motorized vehicles where the goal is to knock the hat off the other rider&#39;s figure. The more racers, the better the duels.</p><p>Now he just needs a few more makers to build their own so the battles can finally begin.</p><p><a href=\"https://chaos.social/tags/hackerspace\" class=\"mention hashtag\" rel=\"tag\">#<span>hackerspace</span></a> <a href=\"https://chaos.social/tags/makerspace\" class=\"mention hashtag\" rel=\"tag\">#<span>makerspace</span></a> <a href=\"https://chaos.social/tags/openworkshop\" class=\"mention hashtag\" rel=\"tag\">#<span>openworkshop</span></a> <a href=\"https://chaos.social/tags/MunichMakerLab\" class=\"mention hashtag\" rel=\"tag\">#<span>MunichMakerLab</span></a> <a href=\"https://chaos.social/tags/MuMaLab\" class=\"mention hashtag\" rel=\"tag\">#<span>MuMaLab</span></a> <a href=\"https://chaos.social/tags/Kreativquartier\" class=\"mention hashtag\" rel=\"tag\">#<span>Kreativquartier</span></a> <a href=\"https://chaos.social/tags/Kreativlabor\" class=\"mention hashtag\" rel=\"tag\">#<span>Kreativlabor</span></a> <a href=\"https://chaos.social/tags/DIYMunich\" class=\"mention hashtag\" rel=\"tag\">#<span>DIYMunich</span></a> <a href=\"https://chaos.social/tags/3dprinting\" class=\"mention hashtag\" rel=\"tag\">#<span>3dprinting</span></a> <a href=\"https://chaos.social/tags/deathracing\" class=\"mention hashtag\" rel=\"tag\">#<span>deathracing</span></a> <a href=\"https://chaos.social/tags/robotcombat\" class=\"mention hashtag\" rel=\"tag\">#<span>robotcombat</span></a></p>",
-    "sources": [
-      {
-        "platform": "mastodon",
-        "id": "117208589338269532",
-        "url": "https://chaos.social/@munichmakerlab/117208589338269532"
-      },
-      {
-        "platform": "bluesky",
-        "id": "3mun4b47yuk2q",
-        "url": "https://bsky.app/profile/munichmakerlab.bsky.social/post/3mun4b47yuk2q"
-      }
-    ],
-    "media": [
-      {
-        "type": "image",
-        "url": "https://posts.munichmakerlab.de/media/mastodon-117208589338269532/00.jpg",
-        "original_url": "https://assets.chaos.social/media_attachments/files/117/208/588/921/663/486/original/5cfddc385ec9577a.jpg",
-        "alt": null
-      }
-    ],
-    "tags": [
-      "hackerspace",
-      "makerspace",
-      "openworkshop",
-      "munichmakerlab",
-      "mumalab",
-      "kreativquartier",
-      "kreativlabor",
-      "diymunich",
-      "3dprinting",
-      "deathracing",
-      "robotcombat"
     ]
   }
 ]

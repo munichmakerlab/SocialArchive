@@ -6,12 +6,21 @@
   <atom:link href="https://posts.munichmakerlab.de/feed.xml" rel="self" type="application/rss+xml"/>
   <description>Archived posts from all MuMaLab social media accounts.</description>
   <language>en-us</language>
-  <lastBuildDate>Tue, 01 Dec 2026 21:05:03 +0000</lastBuildDate>
+  <lastBuildDate>Thu, 03 Dec 2026 02:18:00 +0000</lastBuildDate>
   <image>
     <url>https://posts.munichmakerlab.de/logo.png</url>
     <title>Munich Maker Lab -- Social Archive</title>
     <link>https://posts.munichmakerlab.de/</link>
   </image>
+  <item>
+    <title>December is here, and we're wrapping up the year with a mix of meetups,…</title>
+    <guid isPermaLink="false">mastodon-117715899787375644</guid>
+    <link>https://chaos.social/@munichmakerlab/117715899787375644</link>
+    <pubDate>Wed, 02 Dec 2026 09:01:22 +0000</pubDate>
+    <description><![CDATA[<p>December is here, and we&#39;re wrapping up the year with a mix of meetups, workshops, and community events at Munich Maker Lab.🎄 <br />Whether you&#39;re finishing a project before the holidays or looking for inspiration for the year ahead, there&#39;s still plenty happening at the lab.</p><p>We wish everyone a creative and enjoyable holiday season, and we look forward to seeing you at the lab throughout December.</p><p><a href="https://chaos.social/tags/makerspace" class="mention hashtag" rel="tag">#<span>makerspace</span></a> <a href="https://chaos.social/tags/openworkshop" class="mention hashtag" rel="tag">#<span>openworkshop</span></a> <a href="https://chaos.social/tags/MunichMakerLab" class="mention hashtag" rel="tag">#<span>MunichMakerLab</span></a> <a href="https://chaos.social/tags/MuMaLab" class="mention hashtag" rel="tag">#<span>MuMaLab</span></a> <a href="https://chaos.social/tags/DIYMunich" class="mention hashtag" rel="tag">#<span>DIYMunich</span></a> <a href="https://chaos.social/tags/holidaymakers" class="mention hashtag" rel="tag">#<span>holidaymakers</span></a> <a href="https://chaos.social/tags/3dprinting" class="mention hashtag" rel="tag">#<span>3dprinting</span></a> <a href="https://chaos.social/tags/robotics" class="mention hashtag" rel="tag">#<span>robotics</span></a></p>]]></description>
+    <category>makerspace</category><category>openworkshop</category><category>munichmakerlab</category><category>mumalab</category><category>diymunich</category><category>holidaymakers</category><category>3dprinting</category><category>robotics</category>
+    <enclosure url="https://posts.munichmakerlab.de/media/mastodon-117715899787375644/00.png" type="image/jpeg"/>
+  </item>
   <item>
     <title>November is just around the corner, and we've got a full month of workshops,…</title>
     <guid isPermaLink="false">mastodon-117541898934331993</guid>
