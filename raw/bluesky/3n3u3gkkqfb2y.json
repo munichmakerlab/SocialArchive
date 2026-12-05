@@ -1,0 +1,115 @@
+{
+  "post": {
+    "uri": "at://did:plc:3zzd3bbybpcl53knpuubo23j/app.bsky.feed.post/3n3u3gkkqfb2y",
+    "cid": "bafyreid2xvocaarqrfqrdhouy7vphetxeufeatuhwtdnx3yvesj5i7od7m",
+    "author": {
+      "did": "did:plc:3zzd3bbybpcl53knpuubo23j",
+      "handle": "munichmakerlab.bsky.social",
+      "displayName": "Munich Maker Lab",
+      "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:3zzd3bbybpcl53knpuubo23j/bafkreifsxci6b4wf23qt6v2ldgv4ka5ol6bkl3t672a3rz4mltl5yqz2jm",
+      "associated": {
+        "activitySubscription": {
+          "allowSubscriptions": "followers"
+        }
+      },
+      "labels": [],
+      "createdAt": "2025-01-27T18:24:50.543Z"
+    },
+    "record": {
+      "$type": "app.bsky.feed.post",
+      "createdAt": "2026-12-04T15:15:34.858Z",
+      "embed": {
+        "$type": "app.bsky.embed.images",
+        "images": [
+          {
+            "alt": "",
+            "aspectRatio": {
+              "height": 1350,
+              "width": 1080
+            },
+            "image": {
+              "$type": "blob",
+              "ref": {
+                "$link": "bafkreifjqp26obwjugkcf4c4d6v6vhvfkuyt5uoo3vtp7n6wj5vpehxzjy"
+              },
+              "mimeType": "image/png",
+              "size": 755790
+            }
+          }
+        ]
+      },
+      "facets": [
+        {
+          "features": [
+            {
+              "$type": "app.bsky.richtext.facet#tag",
+              "tag": "makerspace"
+            }
+          ],
+          "index": {
+            "byteEnd": 258,
+            "byteStart": 247
+          }
+        },
+        {
+          "features": [
+            {
+              "$type": "app.bsky.richtext.facet#tag",
+              "tag": "MunichMakerLab"
+            }
+          ],
+          "index": {
+            "byteEnd": 274,
+            "byteStart": 259
+          }
+        },
+        {
+          "features": [
+            {
+              "$type": "app.bsky.richtext.facet#tag",
+              "tag": "3dprinting"
+            }
+          ],
+          "index": {
+            "byteEnd": 286,
+            "byteStart": 275
+          }
+        },
+        {
+          "features": [
+            {
+              "$type": "app.bsky.richtext.facet#tag",
+              "tag": "Kreativlabor"
+            }
+          ],
+          "index": {
+            "byteEnd": 300,
+            "byteStart": 287
+          }
+        }
+      ],
+      "text": "Ever wanted to visit a makerspace but weren't sure where to start?\n\nJoin us for the first MakeHER Night at Munich Maker Lab! An open event for women and gender-diverse makers to get together and explore our workshop!\n\n✨ No experience required.\n #makerspace #MunichMakerLab #3dprinting #Kreativlabor"
+    },
+    "embed": {
+      "images": [
+        {
+          "thumb": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:3zzd3bbybpcl53knpuubo23j/bafkreifjqp26obwjugkcf4c4d6v6vhvfkuyt5uoo3vtp7n6wj5vpehxzjy",
+          "fullsize": "https://cdn.bsky.app/img/feed_fullsize/plain/did:plc:3zzd3bbybpcl53knpuubo23j/bafkreifjqp26obwjugkcf4c4d6v6vhvfkuyt5uoo3vtp7n6wj5vpehxzjy",
+          "alt": "",
+          "aspectRatio": {
+            "height": 1350,
+            "width": 1080
+          }
+        }
+      ],
+      "$type": "app.bsky.embed.images#view"
+    },
+    "bookmarkCount": 0,
+    "replyCount": 0,
+    "repostCount": 0,
+    "likeCount": 0,
+    "quoteCount": 0,
+    "indexedAt": "2026-12-04T15:15:35.854Z",
+    "labels": []
+  }
+}

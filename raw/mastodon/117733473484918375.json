@@ -1,0 +1,137 @@
+{
+  "id": "117733473484918375",
+  "created_at": "2026-12-05T11:30:37.507Z",
+  "in_reply_to_id": null,
+  "in_reply_to_account_id": null,
+  "sensitive": false,
+  "spoiler_text": "",
+  "visibility": "public",
+  "language": "en",
+  "uri": "https://chaos.social/users/munichmakerlab/statuses/117733473484918375",
+  "url": "https://chaos.social/@munichmakerlab/117733473484918375",
+  "replies_count": 0,
+  "reblogs_count": 0,
+  "favourites_count": 1,
+  "quotes_count": 0,
+  "edited_at": null,
+  "content": "<p>The Makera Z1 has officially landed at Munich Maker Lab!</p><p>After a vote from our members, this compact CNC machine is now part of the workshop. From wood and plastics to aluminum and brass, the Z1 opens up new possibilities for makers of all experience levels.</p><p>We look forward to seeing what projects our community creates with it. </p><p>*Note: This is NOT sponsered. We just want to show off our newest addition to the MuMa Lab famly. </p><p><a href=\"https://chaos.social/tags/makerspace\" class=\"mention hashtag\" rel=\"tag\">#<span>makerspace</span></a> <a href=\"https://chaos.social/tags/MunichMakerLab\" class=\"mention hashtag\" rel=\"tag\">#<span>MunichMakerLab</span></a> <a href=\"https://chaos.social/tags/DIYMunich\" class=\"mention hashtag\" rel=\"tag\">#<span>DIYMunich</span></a> <a href=\"https://chaos.social/tags/cnc\" class=\"mention hashtag\" rel=\"tag\">#<span>cnc</span></a> <a href=\"https://chaos.social/tags/makeraz1\" class=\"mention hashtag\" rel=\"tag\">#<span>makeraz1</span></a></p>",
+  "reblog": null,
+  "application": {
+    "name": "Buffer",
+    "website": "https://buffer.com"
+  },
+  "account": {
+    "id": "111578979164883551",
+    "username": "munichmakerlab",
+    "acct": "munichmakerlab",
+    "display_name": "Munich Maker Lab e.V.",
+    "locked": false,
+    "bot": false,
+    "discoverable": true,
+    "indexable": true,
+    "group": false,
+    "created_at": "2023-12-14T00:00:00.000Z",
+    "note": "",
+    "url": "https://chaos.social/@munichmakerlab",
+    "uri": "https://chaos.social/users/munichmakerlab",
+    "avatar": "https://assets.chaos.social/accounts/avatars/111/578/979/164/883/551/original/dfe4e7379752954d.png",
+    "avatar_static": "https://assets.chaos.social/accounts/avatars/111/578/979/164/883/551/original/dfe4e7379752954d.png",
+    "avatar_description": "",
+    "header": "https://assets.chaos.social/accounts/headers/111/578/979/164/883/551/original/5a2df68a7b6e77dc.jpg",
+    "header_static": "https://assets.chaos.social/accounts/headers/111/578/979/164/883/551/original/5a2df68a7b6e77dc.jpg",
+    "header_description": "",
+    "followers_count": 217,
+    "following_count": 11,
+    "statuses_count": 159,
+    "last_status_at": "2026-12-05",
+    "hide_collections": false,
+    "show_media": true,
+    "show_media_replies": true,
+    "show_featured": true,
+    "noindex": false,
+    "feature_approval": {
+      "automatic": [
+        "public"
+      ],
+      "manual": [],
+      "current_user": "denied"
+    },
+    "emojis": [],
+    "roles": [],
+    "fields": [
+      {
+        "name": "Website",
+        "value": "<a href=\"https://munichmakerlab.de\" target=\"_blank\" rel=\"nofollow noopener me\" translate=\"no\"><span class=\"invisible\">https://</span><span class=\"\">munichmakerlab.de</span><span class=\"invisible\"></span></a>",
+        "verified_at": "2024-04-02T08:21:25.228+00:00"
+      },
+      {
+        "name": "Wiki",
+        "value": "<a href=\"https://wiki.munichmakerlab.de\" target=\"_blank\" rel=\"nofollow noopener me\" translate=\"no\"><span class=\"invisible\">https://</span><span class=\"\">wiki.munichmakerlab.de</span><span class=\"invisible\"></span></a>",
+        "verified_at": null
+      }
+    ]
+  },
+  "media_attachments": [
+    {
+      "id": "117733473388300661",
+      "type": "video",
+      "url": "https://assets.chaos.social/media_attachments/files/117/733/473/388/300/661/original/593b78bbe7a4298e.mp4",
+      "preview_url": "https://assets.chaos.social/media_attachments/files/117/733/473/388/300/661/small/593b78bbe7a4298e.png",
+      "remote_url": null,
+      "preview_remote_url": null,
+      "text_url": null,
+      "meta": {
+        "original": {
+          "width": 1080,
+          "height": 1920,
+          "frame_rate": "60/1",
+          "duration": 25.301,
+          "bitrate": 4474343
+        },
+        "small": {
+          "width": 360,
+          "height": 640,
+          "size": "360x640",
+          "aspect": 0.5625
+        }
+      },
+      "description": null,
+      "blurhash": "U26cXop3ayp3o*fRfQfjf8fQfRfRo*fkfQfR"
+    }
+  ],
+  "mentions": [],
+  "tags": [
+    {
+      "name": "makerspace",
+      "url": "https://chaos.social/tags/makerspace"
+    },
+    {
+      "name": "munichmakerlab",
+      "url": "https://chaos.social/tags/munichmakerlab"
+    },
+    {
+      "name": "diymunich",
+      "url": "https://chaos.social/tags/diymunich"
+    },
+    {
+      "name": "cnc",
+      "url": "https://chaos.social/tags/cnc"
+    },
+    {
+      "name": "makeraz1",
+      "url": "https://chaos.social/tags/makeraz1"
+    }
+  ],
+  "emojis": [],
+  "tagged_collections": [],
+  "quote": null,
+  "card": null,
+  "poll": null,
+  "quote_approval": {
+    "automatic": [
+      "public"
+    ],
+    "manual": [],
+    "current_user": "denied"
+  }
+}

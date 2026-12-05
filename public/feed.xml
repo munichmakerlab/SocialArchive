@@ -6,12 +6,30 @@
   <atom:link href="https://posts.munichmakerlab.de/feed.xml" rel="self" type="application/rss+xml"/>
   <description>Archived posts from all MuMaLab social media accounts.</description>
   <language>en-us</language>
-  <lastBuildDate>Fri, 04 Dec 2026 04:17:35 +0000</lastBuildDate>
+  <lastBuildDate>Sat, 05 Dec 2026 11:58:14 +0000</lastBuildDate>
   <image>
     <url>https://posts.munichmakerlab.de/logo.png</url>
     <title>Munich Maker Lab -- Social Archive</title>
     <link>https://posts.munichmakerlab.de/</link>
   </image>
+  <item>
+    <title>The Makera Z1 has officially landed at Munich Maker Lab! After a vote from our…</title>
+    <guid isPermaLink="false">mastodon-117733473484918375</guid>
+    <link>https://chaos.social/@munichmakerlab/117733473484918375</link>
+    <pubDate>Sat, 05 Dec 2026 11:30:37 +0000</pubDate>
+    <description><![CDATA[<p>The Makera Z1 has officially landed at Munich Maker Lab!</p><p>After a vote from our members, this compact CNC machine is now part of the workshop. From wood and plastics to aluminum and brass, the Z1 opens up new possibilities for makers of all experience levels.</p><p>We look forward to seeing what projects our community creates with it. </p><p>*Note: This is NOT sponsered. We just want to show off our newest addition to the MuMa Lab famly. </p><p><a href="https://chaos.social/tags/makerspace" class="mention hashtag" rel="tag">#<span>makerspace</span></a> <a href="https://chaos.social/tags/MunichMakerLab" class="mention hashtag" rel="tag">#<span>MunichMakerLab</span></a> <a href="https://chaos.social/tags/DIYMunich" class="mention hashtag" rel="tag">#<span>DIYMunich</span></a> <a href="https://chaos.social/tags/cnc" class="mention hashtag" rel="tag">#<span>cnc</span></a> <a href="https://chaos.social/tags/makeraz1" class="mention hashtag" rel="tag">#<span>makeraz1</span></a></p>]]></description>
+    <category>makerspace</category><category>munichmakerlab</category><category>diymunich</category><category>cnc</category><category>makeraz1</category>
+    <enclosure url="https://assets.chaos.social/media_attachments/files/117/733/473/388/300/661/original/593b78bbe7a4298e.mp4" type="video/mp4"/>
+  </item>
+  <item>
+    <title>Ever wanted to try a makerspace but weren't sure where to start? Join us for…</title>
+    <guid isPermaLink="false">mastodon-117728696076796181</guid>
+    <link>https://chaos.social/@munichmakerlab/117728696076796181</link>
+    <pubDate>Fri, 04 Dec 2026 15:15:34 +0000</pubDate>
+    <description><![CDATA[<p>Ever wanted to try a makerspace but weren&#39;t sure where to start?</p><p>Join us for the first MakeHER Night at Munich Maker Lab! An open event for women and gender-diverse makers to get together and explore our workshop, meet fellow makers, and learn about the projects our community is working on.</p><p>✨ No experience required.<br /> 🛠 Just bring your curiosity. <br /> <a href="https://chaos.social/tags/makerspace" class="mention hashtag" rel="tag">#<span>makerspace</span></a> <a href="https://chaos.social/tags/MunichMakerLab" class="mention hashtag" rel="tag">#<span>MunichMakerLab</span></a> <a href="https://chaos.social/tags/DIYMunich" class="mention hashtag" rel="tag">#<span>DIYMunich</span></a> <a href="https://chaos.social/tags/3dprinting" class="mention hashtag" rel="tag">#<span>3dprinting</span></a> <a href="https://chaos.social/tags/Kreativlabor" class="mention hashtag" rel="tag">#<span>Kreativlabor</span></a></p>]]></description>
+    <category>makerspace</category><category>munichmakerlab</category><category>diymunich</category><category>3dprinting</category><category>kreativlabor</category>
+    <enclosure url="https://posts.munichmakerlab.de/media/mastodon-117728696076796181/00.png" type="image/jpeg"/>
+  </item>
   <item>
     <title>December is here, and we're wrapping up the year with a mix of meetups,…</title>
     <guid isPermaLink="false">mastodon-117715899787375644</guid>

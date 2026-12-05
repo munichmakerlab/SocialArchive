@@ -1,0 +1,106 @@
+{
+  "post": {
+    "uri": "at://did:plc:3zzd3bbybpcl53knpuubo23j/app.bsky.feed.post/3n3w7dhuwo32i",
+    "cid": "bafyreiber7ulyrtoh7o5jiqmwhefeqeljz2w2jkiemgfj6lj36bxar4psi",
+    "author": {
+      "did": "did:plc:3zzd3bbybpcl53knpuubo23j",
+      "handle": "munichmakerlab.bsky.social",
+      "displayName": "Munich Maker Lab",
+      "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:3zzd3bbybpcl53knpuubo23j/bafkreifsxci6b4wf23qt6v2ldgv4ka5ol6bkl3t672a3rz4mltl5yqz2jm",
+      "associated": {
+        "activitySubscription": {
+          "allowSubscriptions": "followers"
+        }
+      },
+      "labels": [],
+      "createdAt": "2025-01-27T18:24:50.543Z"
+    },
+    "record": {
+      "$type": "app.bsky.feed.post",
+      "createdAt": "2026-12-05T11:30:45.845Z",
+      "embed": {
+        "$type": "app.bsky.embed.video",
+        "aspectRatio": {
+          "height": 1920,
+          "width": 1080
+        },
+        "video": {
+          "$type": "blob",
+          "ref": {
+            "$link": "bafkreiaknhvcx34twqvpnyu6khl6iqfdv5agpinvtowfmivov2yoc3uwjm"
+          },
+          "mimeType": "video/mp4",
+          "size": 9485994
+        }
+      },
+      "facets": [
+        {
+          "features": [
+            {
+              "$type": "app.bsky.richtext.facet#tag",
+              "tag": "makerspace"
+            }
+          ],
+          "index": {
+            "byteEnd": 267,
+            "byteStart": 256
+          }
+        },
+        {
+          "features": [
+            {
+              "$type": "app.bsky.richtext.facet#tag",
+              "tag": "MunichMakerLab"
+            }
+          ],
+          "index": {
+            "byteEnd": 283,
+            "byteStart": 268
+          }
+        },
+        {
+          "features": [
+            {
+              "$type": "app.bsky.richtext.facet#tag",
+              "tag": "cnc"
+            }
+          ],
+          "index": {
+            "byteEnd": 288,
+            "byteStart": 284
+          }
+        },
+        {
+          "features": [
+            {
+              "$type": "app.bsky.richtext.facet#tag",
+              "tag": "makeraz1"
+            }
+          ],
+          "index": {
+            "byteEnd": 298,
+            "byteStart": 289
+          }
+        }
+      ],
+      "text": "The Makera Z1 has officially landed at Munich Maker Lab!\nThis compact CNC machine is now part of the workshop. The Z1 opens up new possibilities for makers of all experience levels.\n\nWe look forward to seeing what projects our community creates with it. \n\n#makerspace #MunichMakerLab #cnc #makeraz1"
+    },
+    "embed": {
+      "cid": "bafkreiaknhvcx34twqvpnyu6khl6iqfdv5agpinvtowfmivov2yoc3uwjm",
+      "playlist": "https://video.bsky.app/watch/did%3Aplc%3A3zzd3bbybpcl53knpuubo23j/bafkreiaknhvcx34twqvpnyu6khl6iqfdv5agpinvtowfmivov2yoc3uwjm/playlist.m3u8",
+      "thumbnail": "https://video.bsky.app/watch/did%3Aplc%3A3zzd3bbybpcl53knpuubo23j/bafkreiaknhvcx34twqvpnyu6khl6iqfdv5agpinvtowfmivov2yoc3uwjm/thumbnail.jpg",
+      "aspectRatio": {
+        "height": 1920,
+        "width": 1080
+      },
+      "$type": "app.bsky.embed.video#view"
+    },
+    "bookmarkCount": 0,
+    "replyCount": 0,
+    "repostCount": 0,
+    "likeCount": 0,
+    "quoteCount": 0,
+    "indexedAt": "2026-12-05T11:30:47.352Z",
+    "labels": []
+  }
+}

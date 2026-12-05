@@ -1,5 +1,73 @@
 [
   {
+    "id": "mastodon-117733473484918375",
+    "published_at": "2026-12-05T11:30:37.507000Z",
+    "updated_at": "2026-12-05T11:30:45.845000Z",
+    "text": "The Makera Z1 has officially landed at Munich Maker Lab!\nAfter a vote from our members, this compact CNC machine is now part of the workshop. From wood and plastics to aluminum and brass, the Z1 opens up new possibilities for makers of all experience levels.\nWe look forward to seeing what projects our community creates with it. \n*Note: This is NOT sponsered. We just want to show off our newest addition to the MuMa Lab famly. \n#makerspace #MunichMakerLab #DIYMunich #cnc #makeraz1",
+    "html": "<p>The Makera Z1 has officially landed at Munich Maker Lab!</p><p>After a vote from our members, this compact CNC machine is now part of the workshop. From wood and plastics to aluminum and brass, the Z1 opens up new possibilities for makers of all experience levels.</p><p>We look forward to seeing what projects our community creates with it. </p><p>*Note: This is NOT sponsered. We just want to show off our newest addition to the MuMa Lab famly. </p><p><a href=\"https://chaos.social/tags/makerspace\" class=\"mention hashtag\" rel=\"tag\">#<span>makerspace</span></a> <a href=\"https://chaos.social/tags/MunichMakerLab\" class=\"mention hashtag\" rel=\"tag\">#<span>MunichMakerLab</span></a> <a href=\"https://chaos.social/tags/DIYMunich\" class=\"mention hashtag\" rel=\"tag\">#<span>DIYMunich</span></a> <a href=\"https://chaos.social/tags/cnc\" class=\"mention hashtag\" rel=\"tag\">#<span>cnc</span></a> <a href=\"https://chaos.social/tags/makeraz1\" class=\"mention hashtag\" rel=\"tag\">#<span>makeraz1</span></a></p>",
+    "sources": [
+      {
+        "platform": "mastodon",
+        "id": "117733473484918375",
+        "url": "https://chaos.social/@munichmakerlab/117733473484918375"
+      },
+      {
+        "platform": "bluesky",
+        "id": "3n3w7dhuwo32i",
+        "url": "https://bsky.app/profile/munichmakerlab.bsky.social/post/3n3w7dhuwo32i"
+      }
+    ],
+    "media": [
+      {
+        "type": "video",
+        "url": "https://assets.chaos.social/media_attachments/files/117/733/473/388/300/661/original/593b78bbe7a4298e.mp4",
+        "original_url": "https://assets.chaos.social/media_attachments/files/117/733/473/388/300/661/original/593b78bbe7a4298e.mp4",
+        "alt": null
+      }
+    ],
+    "tags": [
+      "makerspace",
+      "munichmakerlab",
+      "diymunich",
+      "cnc",
+      "makeraz1"
+    ]
+  },
+  {
+    "id": "mastodon-117728696076796181",
+    "published_at": "2026-12-04T15:15:34.858000Z",
+    "updated_at": "2026-12-04T15:15:40.042000Z",
+    "text": "Ever wanted to try a makerspace but weren't sure where to start?\nJoin us for the first MakeHER Night at Munich Maker Lab! An open event for women and gender-diverse makers to get together and explore our workshop, meet fellow makers, and learn about the projects our community is working on.\n✨ No experience required. 🛠 Just bring your curiosity.  #makerspace #MunichMakerLab #DIYMunich #3dprinting #Kreativlabor",
+    "html": "<p>Ever wanted to try a makerspace but weren&#39;t sure where to start?</p><p>Join us for the first MakeHER Night at Munich Maker Lab! An open event for women and gender-diverse makers to get together and explore our workshop, meet fellow makers, and learn about the projects our community is working on.</p><p>✨ No experience required.<br /> 🛠 Just bring your curiosity. <br /> <a href=\"https://chaos.social/tags/makerspace\" class=\"mention hashtag\" rel=\"tag\">#<span>makerspace</span></a> <a href=\"https://chaos.social/tags/MunichMakerLab\" class=\"mention hashtag\" rel=\"tag\">#<span>MunichMakerLab</span></a> <a href=\"https://chaos.social/tags/DIYMunich\" class=\"mention hashtag\" rel=\"tag\">#<span>DIYMunich</span></a> <a href=\"https://chaos.social/tags/3dprinting\" class=\"mention hashtag\" rel=\"tag\">#<span>3dprinting</span></a> <a href=\"https://chaos.social/tags/Kreativlabor\" class=\"mention hashtag\" rel=\"tag\">#<span>Kreativlabor</span></a></p>",
+    "sources": [
+      {
+        "platform": "mastodon",
+        "id": "117728696076796181",
+        "url": "https://chaos.social/@munichmakerlab/117728696076796181"
+      },
+      {
+        "platform": "bluesky",
+        "id": "3n3u3gkkqfb2y",
+        "url": "https://bsky.app/profile/munichmakerlab.bsky.social/post/3n3u3gkkqfb2y"
+      }
+    ],
+    "media": [
+      {
+        "type": "image",
+        "url": "https://posts.munichmakerlab.de/media/mastodon-117728696076796181/00.png",
+        "original_url": "https://assets.chaos.social/media_attachments/files/117/728/695/990/920/474/original/a24fb95aa8b1471f.png",
+        "alt": null
+      }
+    ],
+    "tags": [
+      "makerspace",
+      "munichmakerlab",
+      "diymunich",
+      "3dprinting",
+      "kreativlabor"
+    ]
+  },
+  {
     "id": "mastodon-117715899787375644",
     "published_at": "2026-12-02T09:01:22.305000Z",
     "updated_at": "2026-12-02T09:01:24.162000Z",

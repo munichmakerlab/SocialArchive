@@ -1,5 +1,73 @@
 [
   {
+    "id": "mastodon-117733473484918375",
+    "published_at": "2026-12-05T11:30:37.507000Z",
+    "updated_at": "2026-12-05T11:30:45.845000Z",
+    "text": "The Makera Z1 has officially landed at Munich Maker Lab!\nAfter a vote from our members, this compact CNC machine is now part of the workshop. From wood and plastics to aluminum and brass, the Z1 opens up new possibilities for makers of all experience levels.\nWe look forward to seeing what projects our community creates with it. \n*Note: This is NOT sponsered. We just want to show off our newest addition to the MuMa Lab famly. \n#makerspace #MunichMakerLab #DIYMunich #cnc #makeraz1",
+    "html": "<p>The Makera Z1 has officially landed at Munich Maker Lab!</p><p>After a vote from our members, this compact CNC machine is now part of the workshop. From wood and plastics to aluminum and brass, the Z1 opens up new possibilities for makers of all experience levels.</p><p>We look forward to seeing what projects our community creates with it. </p><p>*Note: This is NOT sponsered. We just want to show off our newest addition to the MuMa Lab famly. </p><p><a href=\"https://chaos.social/tags/makerspace\" class=\"mention hashtag\" rel=\"tag\">#<span>makerspace</span></a> <a href=\"https://chaos.social/tags/MunichMakerLab\" class=\"mention hashtag\" rel=\"tag\">#<span>MunichMakerLab</span></a> <a href=\"https://chaos.social/tags/DIYMunich\" class=\"mention hashtag\" rel=\"tag\">#<span>DIYMunich</span></a> <a href=\"https://chaos.social/tags/cnc\" class=\"mention hashtag\" rel=\"tag\">#<span>cnc</span></a> <a href=\"https://chaos.social/tags/makeraz1\" class=\"mention hashtag\" rel=\"tag\">#<span>makeraz1</span></a></p>",
+    "sources": [
+      {
+        "platform": "mastodon",
+        "id": "117733473484918375",
+        "url": "https://chaos.social/@munichmakerlab/117733473484918375"
+      },
+      {
+        "platform": "bluesky",
+        "id": "3n3w7dhuwo32i",
+        "url": "https://bsky.app/profile/munichmakerlab.bsky.social/post/3n3w7dhuwo32i"
+      }
+    ],
+    "media": [
+      {
+        "type": "video",
+        "url": "https://assets.chaos.social/media_attachments/files/117/733/473/388/300/661/original/593b78bbe7a4298e.mp4",
+        "original_url": "https://assets.chaos.social/media_attachments/files/117/733/473/388/300/661/original/593b78bbe7a4298e.mp4",
+        "alt": null
+      }
+    ],
+    "tags": [
+      "makerspace",
+      "munichmakerlab",
+      "diymunich",
+      "cnc",
+      "makeraz1"
+    ]
+  },
+  {
+    "id": "mastodon-117728696076796181",
+    "published_at": "2026-12-04T15:15:34.858000Z",
+    "updated_at": "2026-12-04T15:15:40.042000Z",
+    "text": "Ever wanted to try a makerspace but weren't sure where to start?\nJoin us for the first MakeHER Night at Munich Maker Lab! An open event for women and gender-diverse makers to get together and explore our workshop, meet fellow makers, and learn about the projects our community is working on.\n✨ No experience required. 🛠 Just bring your curiosity.  #makerspace #MunichMakerLab #DIYMunich #3dprinting #Kreativlabor",
+    "html": "<p>Ever wanted to try a makerspace but weren&#39;t sure where to start?</p><p>Join us for the first MakeHER Night at Munich Maker Lab! An open event for women and gender-diverse makers to get together and explore our workshop, meet fellow makers, and learn about the projects our community is working on.</p><p>✨ No experience required.<br /> 🛠 Just bring your curiosity. <br /> <a href=\"https://chaos.social/tags/makerspace\" class=\"mention hashtag\" rel=\"tag\">#<span>makerspace</span></a> <a href=\"https://chaos.social/tags/MunichMakerLab\" class=\"mention hashtag\" rel=\"tag\">#<span>MunichMakerLab</span></a> <a href=\"https://chaos.social/tags/DIYMunich\" class=\"mention hashtag\" rel=\"tag\">#<span>DIYMunich</span></a> <a href=\"https://chaos.social/tags/3dprinting\" class=\"mention hashtag\" rel=\"tag\">#<span>3dprinting</span></a> <a href=\"https://chaos.social/tags/Kreativlabor\" class=\"mention hashtag\" rel=\"tag\">#<span>Kreativlabor</span></a></p>",
+    "sources": [
+      {
+        "platform": "mastodon",
+        "id": "117728696076796181",
+        "url": "https://chaos.social/@munichmakerlab/117728696076796181"
+      },
+      {
+        "platform": "bluesky",
+        "id": "3n3u3gkkqfb2y",
+        "url": "https://bsky.app/profile/munichmakerlab.bsky.social/post/3n3u3gkkqfb2y"
+      }
+    ],
+    "media": [
+      {
+        "type": "image",
+        "url": "https://posts.munichmakerlab.de/media/mastodon-117728696076796181/00.png",
+        "original_url": "https://assets.chaos.social/media_attachments/files/117/728/695/990/920/474/original/a24fb95aa8b1471f.png",
+        "alt": null
+      }
+    ],
+    "tags": [
+      "makerspace",
+      "munichmakerlab",
+      "diymunich",
+      "3dprinting",
+      "kreativlabor"
+    ]
+  },
+  {
     "id": "mastodon-117715899787375644",
     "published_at": "2026-12-02T09:01:22.305000Z",
     "updated_at": "2026-12-02T09:01:24.162000Z",
@@ -715,102 +783,6 @@
       "lasercutter",
       "vibecoding",
       "boxmaker"
-    ]
-  },
-  {
-    "id": "mastodon-117248110375493670",
-    "published_at": "2026-09-10T18:16:24.201000Z",
-    "updated_at": "2026-09-10T18:16:37.124000Z",
-    "text": "One of our members supports theatre projects with custom technical gadgets. This unusual-looking device recently received an update: it is a remote-controlled vehicle equipped with moving-head LED lights for creating special effects.\nA particularly useful feature is its direct support for DMX, the protocol commonly used to control lighting equipment in theatre productions.\n#theatre #stageeffects #dmx #hackerspace #makerspace #openworkshop #MunichMakerLab #MuMaLab #Kreativquartier",
-    "html": "<p>One of our members supports theatre projects with custom technical gadgets. This unusual-looking device recently received an update: it is a remote-controlled vehicle equipped with moving-head LED lights for creating special effects.</p><p>A particularly useful feature is its direct support for DMX, the protocol commonly used to control lighting equipment in theatre productions.</p><p><a href=\"https://chaos.social/tags/theatre\" class=\"mention hashtag\" rel=\"tag\">#<span>theatre</span></a> <a href=\"https://chaos.social/tags/stageeffects\" class=\"mention hashtag\" rel=\"tag\">#<span>stageeffects</span></a> <a href=\"https://chaos.social/tags/dmx\" class=\"mention hashtag\" rel=\"tag\">#<span>dmx</span></a> <a href=\"https://chaos.social/tags/hackerspace\" class=\"mention hashtag\" rel=\"tag\">#<span>hackerspace</span></a> <a href=\"https://chaos.social/tags/makerspace\" class=\"mention hashtag\" rel=\"tag\">#<span>makerspace</span></a> <a href=\"https://chaos.social/tags/openworkshop\" class=\"mention hashtag\" rel=\"tag\">#<span>openworkshop</span></a> <a href=\"https://chaos.social/tags/MunichMakerLab\" class=\"mention hashtag\" rel=\"tag\">#<span>MunichMakerLab</span></a> <a href=\"https://chaos.social/tags/MuMaLab\" class=\"mention hashtag\" rel=\"tag\">#<span>MuMaLab</span></a> <a href=\"https://chaos.social/tags/Kreativquartier\" class=\"mention hashtag\" rel=\"tag\">#<span>Kreativquartier</span></a></p>",
-    "sources": [
-      {
-        "platform": "mastodon",
-        "id": "117248110375493670",
-        "url": "https://chaos.social/@munichmakerlab/117248110375493670"
-      },
-      {
-        "platform": "bluesky",
-        "id": "3mv6nvze7222w",
-        "url": "https://bsky.app/profile/munichmakerlab.bsky.social/post/3mv6nvze7222w"
-      }
-    ],
-    "media": [
-      {
-        "type": "image",
-        "url": "https://posts.munichmakerlab.de/media/mastodon-117248110375493670/00.jpg",
-        "original_url": "https://assets.chaos.social/media_attachments/files/117/248/105/985/641/413/original/cdd18830861f0db9.jpg",
-        "alt": null
-      },
-      {
-        "type": "image",
-        "url": "https://posts.munichmakerlab.de/media/mastodon-117248110375493670/01.jpg",
-        "original_url": "https://assets.chaos.social/media_attachments/files/117/248/105/949/189/253/original/c8f4d867f6250d22.jpg",
-        "alt": null
-      },
-      {
-        "type": "image",
-        "url": "https://posts.munichmakerlab.de/media/mastodon-117248110375493670/02.jpg",
-        "original_url": "https://assets.chaos.social/media_attachments/files/117/248/105/988/844/152/original/99c4fd9107dd4db1.jpg",
-        "alt": null
-      },
-      {
-        "type": "image",
-        "url": "https://posts.munichmakerlab.de/media/mastodon-117248110375493670/03.jpg",
-        "original_url": "https://assets.chaos.social/media_attachments/files/117/248/105/818/032/290/original/617c6517e2a24a3c.jpg",
-        "alt": null
-      }
-    ],
-    "tags": [
-      "theatre",
-      "stageeffects",
-      "dmx",
-      "hackerspace",
-      "makerspace",
-      "openworkshop",
-      "munichmakerlab",
-      "mumalab",
-      "kreativquartier"
-    ]
-  },
-  {
-    "id": "mastodon-117240146027825683",
-    "published_at": "2026-09-09T08:30:57.924000Z",
-    "updated_at": "2026-09-09T08:33:03.279000Z",
-    "text": "One of our member build a small turret orchestra inspired by Portal 2.\nEach turret is driven by a solenoid switched through a solid state relay. Conductive copper strips and 3D printed spring contacts make the units hot-swappable, while a Pi plays a MIDI file and the original audio at the same time, triggering each turret based on its assigned note.\n#hackerspace #makerspace #openworkshop #MunichMakerLab #MuMaLab #Kreativquartier #Kreativlabor #DIYMunich #portal2 #midi #raspberrypi",
-    "html": "<p>One of our member build a small turret orchestra inspired by Portal 2.</p><p>Each turret is driven by a solenoid switched through a solid state relay. Conductive copper strips and 3D printed spring contacts make the units hot-swappable, while a Pi plays a MIDI file and the original audio at the same time, triggering each turret based on its assigned note.</p><p><a href=\"https://chaos.social/tags/hackerspace\" class=\"mention hashtag\" rel=\"tag\">#<span>hackerspace</span></a> <a href=\"https://chaos.social/tags/makerspace\" class=\"mention hashtag\" rel=\"tag\">#<span>makerspace</span></a> <a href=\"https://chaos.social/tags/openworkshop\" class=\"mention hashtag\" rel=\"tag\">#<span>openworkshop</span></a> <a href=\"https://chaos.social/tags/MunichMakerLab\" class=\"mention hashtag\" rel=\"tag\">#<span>MunichMakerLab</span></a> <a href=\"https://chaos.social/tags/MuMaLab\" class=\"mention hashtag\" rel=\"tag\">#<span>MuMaLab</span></a> <a href=\"https://chaos.social/tags/Kreativquartier\" class=\"mention hashtag\" rel=\"tag\">#<span>Kreativquartier</span></a> <a href=\"https://chaos.social/tags/Kreativlabor\" class=\"mention hashtag\" rel=\"tag\">#<span>Kreativlabor</span></a> <a href=\"https://chaos.social/tags/DIYMunich\" class=\"mention hashtag\" rel=\"tag\">#<span>DIYMunich</span></a> <a href=\"https://chaos.social/tags/portal2\" class=\"mention hashtag\" rel=\"tag\">#<span>portal2</span></a> <a href=\"https://chaos.social/tags/midi\" class=\"mention hashtag\" rel=\"tag\">#<span>midi</span></a> <a href=\"https://chaos.social/tags/raspberrypi\" class=\"mention hashtag\" rel=\"tag\">#<span>raspberrypi</span></a></p>",
-    "sources": [
-      {
-        "platform": "mastodon",
-        "id": "117240146027825683",
-        "url": "https://chaos.social/@munichmakerlab/117240146027825683"
-      },
-      {
-        "platform": "bluesky",
-        "id": "3mv34tlxuxk27",
-        "url": "https://bsky.app/profile/munichmakerlab.bsky.social/post/3mv34tlxuxk27"
-      }
-    ],
-    "media": [
-      {
-        "type": "video",
-        "url": "https://assets.chaos.social/media_attachments/files/117/240/142/294/303/647/original/679dd09b4921ef2b.mp4",
-        "original_url": "https://assets.chaos.social/media_attachments/files/117/240/142/294/303/647/original/679dd09b4921ef2b.mp4",
-        "alt": null
-      }
-    ],
-    "tags": [
-      "hackerspace",
-      "makerspace",
-      "openworkshop",
-      "munichmakerlab",
-      "mumalab",
-      "kreativquartier",
-      "kreativlabor",
-      "diymunich",
-      "portal2",
-      "midi",
-      "raspberrypi"
     ]
   }
 ]
