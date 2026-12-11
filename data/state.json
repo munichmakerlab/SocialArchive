@@ -1,8 +1,8 @@
 {
   "mastodon": {
     "status": "ok",
-    "last_attempt": "2026-12-10T18:11:56.419641+00:00",
-    "last_success": "2026-12-10T18:11:56.419641+00:00",
+    "last_attempt": "2026-12-11T19:34:23.783899+00:00",
+    "last_success": "2026-12-11T19:34:23.783899+00:00",
     "new_posts_last_run": 0,
     "known_count": 40,
     "error": null,
@@ -10,8 +10,8 @@
   },
   "bluesky": {
     "status": "ok",
-    "last_attempt": "2026-12-10T18:11:56.739054+00:00",
-    "last_success": "2026-12-10T18:11:56.739054+00:00",
+    "last_attempt": "2026-12-11T19:34:24.072581+00:00",
+    "last_success": "2026-12-11T19:34:24.072581+00:00",
     "new_posts_last_run": 0,
     "known_count": 40,
     "error": null,
@@ -19,8 +19,8 @@
   },
   "tumblr": {
     "status": "ok",
-    "last_attempt": "2026-12-10T18:11:57.066996+00:00",
-    "last_success": "2026-12-10T18:11:57.066996+00:00",
+    "last_attempt": "2026-12-11T19:34:24.391199+00:00",
+    "last_success": "2026-12-11T19:34:24.391199+00:00",
     "new_posts_last_run": 0,
     "known_count": 20,
     "error": null,
