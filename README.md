@@ -10,8 +10,8 @@ history independently of the external platforms and serve it as
 <!-- STATUS:START -->
 | | Mastodon | Bluesky | Tumblr | Instagram | Twitter/X |
 |---|---|---|---|---|---|
-| Status | ❌ | ✅ | ❌ | ⛔ | ⛔ |
-| Last successful sync (UTC) | 2026-12-12 18:14:12 UTC | 2026-12-14 19:16:21 UTC | 2026-12-13 17:44:11 UTC | never | never |
+| Status | ✅ | ✅ | ✅ | ⛔ | ⛔ |
+| Last successful sync (UTC) | 2026-12-15 23:06:42 UTC | 2026-12-15 23:06:42 UTC | 2026-12-15 23:06:43 UTC | never | never |
 | New posts (last run) | +0 | +0 | +0 | – | – |
 | Known posts | 40 | 40 | 20 | – | – |
 <!-- STATUS:END -->

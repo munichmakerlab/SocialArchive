@@ -7,6 +7,7 @@
       "handle": "munichmakerlab.bsky.social",
       "displayName": "Munich Maker Lab",
       "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:3zzd3bbybpcl53knpuubo23j/bafkreifsxci6b4wf23qt6v2ldgv4ka5ol6bkl3t672a3rz4mltl5yqz2jm",
+      "banner": "https://cdn.bsky.app/img/banner/plain/did:plc:3zzd3bbybpcl53knpuubo23j/bafkreieh5vvuhw655hi7jgrwzeaz34b7jeldvzd67e3ydiaq7mxqhfvuea",
       "associated": {
         "activitySubscription": {
           "allowSubscriptions": "followers"
