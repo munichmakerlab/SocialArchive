@@ -11,7 +11,7 @@ history independently of the external platforms and serve it as
 | | Mastodon | Bluesky | Tumblr | Instagram | Twitter/X |
 |---|---|---|---|---|---|
 | Status | ✅ | ✅ | ✅ | ⛔ | ⛔ |
-| Last successful sync (UTC) | 2026-12-15 23:06:42 UTC | 2026-12-15 23:06:42 UTC | 2026-12-15 23:06:43 UTC | never | never |
+| Last successful sync (UTC) | 2026-12-16 14:23:58 UTC | 2026-12-16 14:23:58 UTC | 2026-12-16 14:23:58 UTC | never | never |
 | New posts (last run) | +0 | +0 | +0 | – | – |
 | Known posts | 40 | 40 | 20 | – | – |
 <!-- STATUS:END -->
