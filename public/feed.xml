@@ -6,12 +6,21 @@
   <atom:link href="https://posts.munichmakerlab.de/feed.xml" rel="self" type="application/rss+xml"/>
   <description>Archived posts from all MuMaLab social media accounts.</description>
   <language>en-us</language>
-  <lastBuildDate>Thu, 17 Dec 2026 09:51:19 +0000</lastBuildDate>
+  <lastBuildDate>Fri, 18 Dec 2026 09:37:29 +0000</lastBuildDate>
   <image>
     <url>https://posts.munichmakerlab.de/logo.png</url>
     <title>Munich Maker Lab -- Social Archive</title>
     <link>https://posts.munichmakerlab.de/</link>
   </image>
+  <item>
+    <title>For this #ThrowbackThursday, check out one of our favorite improvements to the…</title>
+    <guid isPermaLink="false">bluesky-3n4uexm7djq24</guid>
+    <link>https://bsky.app/profile/munichmakerlab.bsky.social/post/3n4uexm7djq24</link>
+    <pubDate>Thu, 17 Dec 2026 11:31:22 +0000</pubDate>
+    <description><![CDATA[<p>For this #ThrowbackThursday, check out one of our favorite improvements to the workshop! After selling our old big CNC in spring, members used the freed-up space to build a solid workbench.</p><p>#makerspace #openworkshop #MunichMakerLab #MuMaLab #Kreativquartier #Kreativlabor #DIYMunich #cnc</p>]]></description>
+    
+    <enclosure url="https://posts.munichmakerlab.de/media/bluesky-3n4uexm7djq24/00.jpg" type="image/jpeg"/><enclosure url="https://posts.munichmakerlab.de/media/bluesky-3n4uexm7djq24/01.jpg" type="image/jpeg"/><enclosure url="https://posts.munichmakerlab.de/media/bluesky-3n4uexm7djq24/02.jpg" type="image/jpeg"/><enclosure url="https://posts.munichmakerlab.de/media/bluesky-3n4uexm7djq24/03.jpg" type="image/jpeg"/>
+  </item>
   <item>
     <title>The Makera Z1 has officially landed at Munich Maker Lab! After a vote from our…</title>
     <guid isPermaLink="false">mastodon-117733473484918375</guid>
