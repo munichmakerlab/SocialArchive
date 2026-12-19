@@ -1,0 +1,231 @@
+{
+  "id": "117801424323162536",
+  "created_at": "2026-12-17T11:31:25.014Z",
+  "in_reply_to_id": null,
+  "in_reply_to_account_id": null,
+  "sensitive": false,
+  "spoiler_text": "",
+  "visibility": "public",
+  "language": "en",
+  "uri": "https://chaos.social/users/munichmakerlab/statuses/117801424323162536",
+  "url": "https://chaos.social/@munichmakerlab/117801424323162536",
+  "replies_count": 0,
+  "reblogs_count": 0,
+  "favourites_count": 3,
+  "quotes_count": 0,
+  "edited_at": null,
+  "content": "<p>For this <a href=\"https://chaos.social/tags/ThrowbackThursday\" class=\"mention hashtag\" rel=\"tag\">#<span>ThrowbackThursday</span></a>, check out one of our favorite improvements to the workshop! After we sold our old big CNC in spring, some of our members used the newly freed-up space to build a simple but solid workbench to extend our working table area.<br />The depth of the table gives plenty of space to work on projects, and our new CNC projects also have a proper place now.</p><p><a href=\"https://chaos.social/tags/makerspace\" class=\"mention hashtag\" rel=\"tag\">#<span>makerspace</span></a> <a href=\"https://chaos.social/tags/openworkshop\" class=\"mention hashtag\" rel=\"tag\">#<span>openworkshop</span></a> <a href=\"https://chaos.social/tags/MunichMakerLab\" class=\"mention hashtag\" rel=\"tag\">#<span>MunichMakerLab</span></a> <a href=\"https://chaos.social/tags/MuMaLab\" class=\"mention hashtag\" rel=\"tag\">#<span>MuMaLab</span></a> <a href=\"https://chaos.social/tags/Kreativquartier\" class=\"mention hashtag\" rel=\"tag\">#<span>Kreativquartier</span></a> <a href=\"https://chaos.social/tags/Kreativlabor\" class=\"mention hashtag\" rel=\"tag\">#<span>Kreativlabor</span></a> <a href=\"https://chaos.social/tags/DIYMunich\" class=\"mention hashtag\" rel=\"tag\">#<span>DIYMunich</span></a> <a href=\"https://chaos.social/tags/workbench\" class=\"mention hashtag\" rel=\"tag\">#<span>workbench</span></a> <a href=\"https://chaos.social/tags/cnc\" class=\"mention hashtag\" rel=\"tag\">#<span>cnc</span></a></p>",
+  "reblog": null,
+  "application": {
+    "name": "Buffer",
+    "website": "https://buffer.com"
+  },
+  "account": {
+    "id": "111578979164883551",
+    "username": "munichmakerlab",
+    "acct": "munichmakerlab",
+    "display_name": "Munich Maker Lab e.V.",
+    "locked": false,
+    "bot": false,
+    "discoverable": true,
+    "indexable": true,
+    "group": false,
+    "created_at": "2023-12-14T00:00:00.000Z",
+    "note": "",
+    "url": "https://chaos.social/@munichmakerlab",
+    "uri": "https://chaos.social/users/munichmakerlab",
+    "avatar": "https://assets.chaos.social/accounts/avatars/111/578/979/164/883/551/original/dfe4e7379752954d.png",
+    "avatar_static": "https://assets.chaos.social/accounts/avatars/111/578/979/164/883/551/original/dfe4e7379752954d.png",
+    "avatar_description": "",
+    "header": "https://assets.chaos.social/accounts/headers/111/578/979/164/883/551/original/5a2df68a7b6e77dc.jpg",
+    "header_static": "https://assets.chaos.social/accounts/headers/111/578/979/164/883/551/original/5a2df68a7b6e77dc.jpg",
+    "header_description": "",
+    "followers_count": 218,
+    "following_count": 11,
+    "statuses_count": 160,
+    "last_status_at": "2026-12-17",
+    "hide_collections": false,
+    "show_media": true,
+    "show_media_replies": true,
+    "show_featured": true,
+    "noindex": false,
+    "feature_approval": {
+      "automatic": [
+        "public"
+      ],
+      "manual": [],
+      "current_user": "denied"
+    },
+    "emojis": [],
+    "roles": [],
+    "fields": [
+      {
+        "name": "Website",
+        "value": "<a href=\"https://munichmakerlab.de\" target=\"_blank\" rel=\"nofollow noopener me\" translate=\"no\"><span class=\"invisible\">https://</span><span class=\"\">munichmakerlab.de</span><span class=\"invisible\"></span></a>",
+        "verified_at": "2024-04-02T08:21:25.228+00:00"
+      },
+      {
+        "name": "Wiki",
+        "value": "<a href=\"https://wiki.munichmakerlab.de\" target=\"_blank\" rel=\"nofollow noopener me\" translate=\"no\"><span class=\"invisible\">https://</span><span class=\"\">wiki.munichmakerlab.de</span><span class=\"invisible\"></span></a>",
+        "verified_at": null
+      }
+    ]
+  },
+  "media_attachments": [
+    {
+      "id": "117801424220747957",
+      "type": "image",
+      "url": "https://assets.chaos.social/media_attachments/files/117/801/424/220/747/957/original/f71b3508a46fbf40.jpeg",
+      "preview_url": "https://assets.chaos.social/media_attachments/files/117/801/424/220/747/957/small/f71b3508a46fbf40.jpeg",
+      "remote_url": null,
+      "preview_remote_url": null,
+      "text_url": null,
+      "meta": {
+        "original": {
+          "width": 3840,
+          "height": 2160,
+          "size": "3840x2160",
+          "aspect": 1.7777777777777777
+        },
+        "small": {
+          "width": 640,
+          "height": 360,
+          "size": "640x360",
+          "aspect": 1.7777777777777777
+        }
+      },
+      "description": null,
+      "blurhash": "UHGRhxr;J:xV~UkBT1RkRjs.xunNNLaxxtn#"
+    },
+    {
+      "id": "117801424221714240",
+      "type": "image",
+      "url": "https://assets.chaos.social/media_attachments/files/117/801/424/221/714/240/original/13c83ba6b48ec7a1.jpeg",
+      "preview_url": "https://assets.chaos.social/media_attachments/files/117/801/424/221/714/240/small/13c83ba6b48ec7a1.jpeg",
+      "remote_url": null,
+      "preview_remote_url": null,
+      "text_url": null,
+      "meta": {
+        "original": {
+          "width": 3840,
+          "height": 2160,
+          "size": "3840x2160",
+          "aspect": 1.7777777777777777
+        },
+        "small": {
+          "width": 640,
+          "height": 360,
+          "size": "640x360",
+          "aspect": 1.7777777777777777
+        }
+      },
+      "description": null,
+      "blurhash": "UGHnc^T159?G~99v9boc9aoz%1t6ozg4tSkE"
+    },
+    {
+      "id": "117801424239228295",
+      "type": "image",
+      "url": "https://assets.chaos.social/media_attachments/files/117/801/424/239/228/295/original/19a5e661de1adaa1.jpeg",
+      "preview_url": "https://assets.chaos.social/media_attachments/files/117/801/424/239/228/295/small/19a5e661de1adaa1.jpeg",
+      "remote_url": null,
+      "preview_remote_url": null,
+      "text_url": null,
+      "meta": {
+        "original": {
+          "width": 3840,
+          "height": 2160,
+          "size": "3840x2160",
+          "aspect": 1.7777777777777777
+        },
+        "small": {
+          "width": 640,
+          "height": 360,
+          "size": "640x360",
+          "aspect": 1.7777777777777777
+        }
+      },
+      "description": null,
+      "blurhash": "UIHd]NIuER-;};NIE2xWE3E1xBs:4;%2%Mt8"
+    },
+    {
+      "id": "117801424220747958",
+      "type": "image",
+      "url": "https://assets.chaos.social/media_attachments/files/117/801/424/220/747/958/original/45d6fd31435d40b8.jpeg",
+      "preview_url": "https://assets.chaos.social/media_attachments/files/117/801/424/220/747/958/small/45d6fd31435d40b8.jpeg",
+      "remote_url": null,
+      "preview_remote_url": null,
+      "text_url": null,
+      "meta": {
+        "original": {
+          "width": 3325,
+          "height": 2494,
+          "size": "3325x2494",
+          "aspect": 1.3331996792301524
+        },
+        "small": {
+          "width": 554,
+          "height": 416,
+          "size": "554x416",
+          "aspect": 1.3317307692307692
+        }
+      },
+      "description": null,
+      "blurhash": "UJF5y]S6K7nh~VWBtlV?I@oc-:RP%LofogWB"
+    }
+  ],
+  "mentions": [],
+  "tags": [
+    {
+      "name": "throwbackthursday",
+      "url": "https://chaos.social/tags/throwbackthursday"
+    },
+    {
+      "name": "makerspace",
+      "url": "https://chaos.social/tags/makerspace"
+    },
+    {
+      "name": "openworkshop",
+      "url": "https://chaos.social/tags/openworkshop"
+    },
+    {
+      "name": "munichmakerlab",
+      "url": "https://chaos.social/tags/munichmakerlab"
+    },
+    {
+      "name": "mumalab",
+      "url": "https://chaos.social/tags/mumalab"
+    },
+    {
+      "name": "kreativquartier",
+      "url": "https://chaos.social/tags/kreativquartier"
+    },
+    {
+      "name": "kreativlabor",
+      "url": "https://chaos.social/tags/kreativlabor"
+    },
+    {
+      "name": "diymunich",
+      "url": "https://chaos.social/tags/diymunich"
+    },
+    {
+      "name": "workbench",
+      "url": "https://chaos.social/tags/workbench"
+    },
+    {
+      "name": "cnc",
+      "url": "https://chaos.social/tags/cnc"
+    }
+  ],
+  "emojis": [],
+  "tagged_collections": [],
+  "quote": null,
+  "card": null,
+  "poll": null,
+  "quote_approval": {
+    "automatic": [
+      "public"
+    ],
+    "manual": [],
+    "current_user": "denied"
+  }
+}
