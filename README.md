@@ -11,9 +11,9 @@ history independently of the external platforms and serve it as
 | | Mastodon | Bluesky | Tumblr | Instagram | Twitter/X |
 |---|---|---|---|---|---|
 | Status | ✅ | ✅ | ✅ | ⛔ | ⛔ |
-| Last successful sync (UTC) | 2026-12-21 10:35:35 UTC | 2026-12-21 10:35:35 UTC | 2026-12-21 10:35:36 UTC | never | never |
-| New posts (last run) | +0 | +0 | +0 | – | – |
-| Known posts | 41 | 41 | 20 | – | – |
+| Last successful sync (UTC) | 2026-12-22 10:14:37 UTC | 2026-12-22 10:14:37 UTC | 2026-12-22 10:14:38 UTC | never | never |
+| New posts (last run) | +1 | +1 | +0 | – | – |
+| Known posts | 42 | 42 | 20 | – | – |
 <!-- STATUS:END -->
 
 A source erroring or going quiet never deletes previously-archived posts --

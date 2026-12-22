@@ -1,5 +1,44 @@
 [
   {
+    "id": "mastodon-117824075527961950",
+    "published_at": "2026-12-21T11:31:53.187000Z",
+    "updated_at": "2026-12-21T11:31:54.969000Z",
+    "text": "As a community makerspace where members have key access to our workshop, we don't have fixed opening hours, besides our Open Community Thursdays\nNevertheless, guests can always drop by whenever our space status shows 'open' (displayed on our website.) To make it easier for guests , we now show our data with a statistical overview: https://status.munichmakerlab.de.\nData shows that our space is much more open due to the rising amount of members.\n#hackerspace #makerspace #openworkshop #MunichMakerLab",
+    "html": "<p>As a community makerspace where members have key access to our workshop, we don&#39;t have fixed opening hours, besides our Open Community Thursdays</p><p>Nevertheless, guests can always drop by whenever our space status shows &#39;open&#39; (displayed on our website.) To make it easier for guests , we now show our data with a statistical overview: <a href=\"https://status.munichmakerlab.de\" target=\"_blank\" rel=\"nofollow noopener\" translate=\"no\"><span class=\"invisible\">https://</span><span class=\"\">status.munichmakerlab.de</span><span class=\"invisible\"></span></a>.</p><p>Data shows that our space is much more open due to the rising amount of members.</p><p><a href=\"https://chaos.social/tags/hackerspace\" class=\"mention hashtag\" rel=\"tag\">#<span>hackerspace</span></a> <a href=\"https://chaos.social/tags/makerspace\" class=\"mention hashtag\" rel=\"tag\">#<span>makerspace</span></a> <a href=\"https://chaos.social/tags/openworkshop\" class=\"mention hashtag\" rel=\"tag\">#<span>openworkshop</span></a> <a href=\"https://chaos.social/tags/MunichMakerLab\" class=\"mention hashtag\" rel=\"tag\">#<span>MunichMakerLab</span></a></p>",
+    "sources": [
+      {
+        "platform": "mastodon",
+        "id": "117824075527961950",
+        "url": "https://chaos.social/@munichmakerlab/117824075527961950"
+      },
+      {
+        "platform": "bluesky",
+        "id": "3n56gu7d7bg2n",
+        "url": "https://bsky.app/profile/munichmakerlab.bsky.social/post/3n56gu7d7bg2n"
+      }
+    ],
+    "media": [
+      {
+        "type": "image",
+        "url": "https://posts.munichmakerlab.de/media/mastodon-117824075527961950/00.jpeg",
+        "original_url": "https://assets.chaos.social/media_attachments/files/117/824/075/438/356/539/original/e8198bdf84e2e6cb.jpeg",
+        "alt": null
+      },
+      {
+        "type": "image",
+        "url": "https://posts.munichmakerlab.de/media/mastodon-117824075527961950/01.jpeg",
+        "original_url": "https://assets.chaos.social/media_attachments/files/117/824/075/443/970/460/original/cd48ce2c43b2f561.jpeg",
+        "alt": null
+      }
+    ],
+    "tags": [
+      "hackerspace",
+      "makerspace",
+      "openworkshop",
+      "munichmakerlab"
+    ]
+  },
+  {
     "id": "mastodon-117801424323162536",
     "published_at": "2026-12-17T11:31:22.491000Z",
     "updated_at": "2026-12-17T11:31:25.014000Z",
@@ -725,63 +764,5 @@
       }
     ],
     "tags": []
-  },
-  {
-    "id": "mastodon-117316191896683196",
-    "published_at": "2026-09-22T18:50:25.774000Z",
-    "updated_at": "2026-09-22T18:51:07.921000Z",
-    "text": "Sometimes the flu turns into maker time. One of our members spent his sick days modding his 3D printer to hold a pen and writing custom plotter software, with help from one of the latest AI models. It has presets for paper games and of course, proper Bavarian language support. Priorities.\n#hackerspace #makerspace #openworkshop #MunichMakerLab #MuMaLab #Kreativquartier #Kreativlabor #DIYMunich #3dprinting #plotter #aitools",
-    "html": "<p>Sometimes the flu turns into maker time. One of our members spent his sick days modding his 3D printer to hold a pen and writing custom plotter software, with help from one of the latest AI models. It has presets for paper games and of course, proper Bavarian language support. Priorities.</p><p><a href=\"https://chaos.social/tags/hackerspace\" class=\"mention hashtag\" rel=\"tag\">#<span>hackerspace</span></a> <a href=\"https://chaos.social/tags/makerspace\" class=\"mention hashtag\" rel=\"tag\">#<span>makerspace</span></a> <a href=\"https://chaos.social/tags/openworkshop\" class=\"mention hashtag\" rel=\"tag\">#<span>openworkshop</span></a> <a href=\"https://chaos.social/tags/MunichMakerLab\" class=\"mention hashtag\" rel=\"tag\">#<span>MunichMakerLab</span></a> <a href=\"https://chaos.social/tags/MuMaLab\" class=\"mention hashtag\" rel=\"tag\">#<span>MuMaLab</span></a> <a href=\"https://chaos.social/tags/Kreativquartier\" class=\"mention hashtag\" rel=\"tag\">#<span>Kreativquartier</span></a> <a href=\"https://chaos.social/tags/Kreativlabor\" class=\"mention hashtag\" rel=\"tag\">#<span>Kreativlabor</span></a> <a href=\"https://chaos.social/tags/DIYMunich\" class=\"mention hashtag\" rel=\"tag\">#<span>DIYMunich</span></a> <a href=\"https://chaos.social/tags/3dprinting\" class=\"mention hashtag\" rel=\"tag\">#<span>3dprinting</span></a> <a href=\"https://chaos.social/tags/plotter\" class=\"mention hashtag\" rel=\"tag\">#<span>plotter</span></a> <a href=\"https://chaos.social/tags/aitools\" class=\"mention hashtag\" rel=\"tag\">#<span>aitools</span></a></p>",
-    "sources": [
-      {
-        "platform": "mastodon",
-        "id": "117316191896683196",
-        "url": "https://chaos.social/@munichmakerlab/117316191896683196"
-      },
-      {
-        "platform": "bluesky",
-        "id": "3mw4vgrngfs2g",
-        "url": "https://bsky.app/profile/munichmakerlab.bsky.social/post/3mw4vgrngfs2g"
-      }
-    ],
-    "media": [
-      {
-        "type": "image",
-        "url": "https://posts.munichmakerlab.de/media/mastodon-117316191896683196/00.jpg",
-        "original_url": "https://assets.chaos.social/media_attachments/files/117/316/183/094/267/891/original/da12eeb90bcf85f7.jpg",
-        "alt": null
-      },
-      {
-        "type": "image",
-        "url": "https://posts.munichmakerlab.de/media/mastodon-117316191896683196/01.png",
-        "original_url": "https://assets.chaos.social/media_attachments/files/117/316/183/132/020/871/original/6ec56e608a74890b.png",
-        "alt": null
-      },
-      {
-        "type": "image",
-        "url": "https://posts.munichmakerlab.de/media/mastodon-117316191896683196/02.jpeg",
-        "original_url": "https://assets.chaos.social/media_attachments/files/117/316/190/820/823/345/original/46310c10b98be752.jpeg",
-        "alt": null
-      },
-      {
-        "type": "image",
-        "url": "https://posts.munichmakerlab.de/media/mastodon-117316191896683196/03.png",
-        "original_url": "https://assets.chaos.social/media_attachments/files/117/316/183/018/451/823/original/f62fcc829b4b2536.png",
-        "alt": null
-      }
-    ],
-    "tags": [
-      "hackerspace",
-      "makerspace",
-      "openworkshop",
-      "munichmakerlab",
-      "mumalab",
-      "kreativquartier",
-      "kreativlabor",
-      "diymunich",
-      "3dprinting",
-      "plotter",
-      "aitools"
-    ]
   }
 ]

@@ -6,12 +6,21 @@
   <atom:link href="https://posts.munichmakerlab.de/feed.xml" rel="self" type="application/rss+xml"/>
   <description>Archived posts from all MuMaLab social media accounts.</description>
   <language>en-us</language>
-  <lastBuildDate>Mon, 21 Dec 2026 10:35:36 +0000</lastBuildDate>
+  <lastBuildDate>Tue, 22 Dec 2026 10:14:40 +0000</lastBuildDate>
   <image>
     <url>https://posts.munichmakerlab.de/logo.png</url>
     <title>Munich Maker Lab -- Social Archive</title>
     <link>https://posts.munichmakerlab.de/</link>
   </image>
+  <item>
+    <title>As a community makerspace where members have key access to our workshop, we…</title>
+    <guid isPermaLink="false">mastodon-117824075527961950</guid>
+    <link>https://chaos.social/@munichmakerlab/117824075527961950</link>
+    <pubDate>Mon, 21 Dec 2026 11:31:53 +0000</pubDate>
+    <description><![CDATA[<p>As a community makerspace where members have key access to our workshop, we don&#39;t have fixed opening hours, besides our Open Community Thursdays</p><p>Nevertheless, guests can always drop by whenever our space status shows &#39;open&#39; (displayed on our website.) To make it easier for guests , we now show our data with a statistical overview: <a href="https://status.munichmakerlab.de" target="_blank" rel="nofollow noopener" translate="no"><span class="invisible">https://</span><span class="">status.munichmakerlab.de</span><span class="invisible"></span></a>.</p><p>Data shows that our space is much more open due to the rising amount of members.</p><p><a href="https://chaos.social/tags/hackerspace" class="mention hashtag" rel="tag">#<span>hackerspace</span></a> <a href="https://chaos.social/tags/makerspace" class="mention hashtag" rel="tag">#<span>makerspace</span></a> <a href="https://chaos.social/tags/openworkshop" class="mention hashtag" rel="tag">#<span>openworkshop</span></a> <a href="https://chaos.social/tags/MunichMakerLab" class="mention hashtag" rel="tag">#<span>MunichMakerLab</span></a></p>]]></description>
+    <category>hackerspace</category><category>makerspace</category><category>openworkshop</category><category>munichmakerlab</category>
+    <enclosure url="https://posts.munichmakerlab.de/media/mastodon-117824075527961950/00.jpeg" type="image/jpeg"/><enclosure url="https://posts.munichmakerlab.de/media/mastodon-117824075527961950/01.jpeg" type="image/jpeg"/>
+  </item>
   <item>
     <title>For this #ThrowbackThursday, check out one of our favorite improvements to the…</title>
     <guid isPermaLink="false">mastodon-117801424323162536</guid>
