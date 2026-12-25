@@ -1,0 +1,200 @@
+{
+  "post": {
+    "uri": "at://did:plc:3zzd3bbybpcl53knpuubo23j/app.bsky.feed.post/3n5gc3xnwju25",
+    "cid": "bafyreibm63x6cvjziyu53bw4373wzs3mth3kabhyfdefnffqde2gperhdy",
+    "author": {
+      "did": "did:plc:3zzd3bbybpcl53knpuubo23j",
+      "handle": "munichmakerlab.bsky.social",
+      "displayName": "Munich Maker Lab",
+      "avatar": "https://cdn.bsky.app/img/avatar/plain/did:plc:3zzd3bbybpcl53knpuubo23j/bafkreifsxci6b4wf23qt6v2ldgv4ka5ol6bkl3t672a3rz4mltl5yqz2jm",
+      "banner": "https://cdn.bsky.app/img/banner/plain/did:plc:3zzd3bbybpcl53knpuubo23j/bafkreieh5vvuhw655hi7jgrwzeaz34b7jeldvzd67e3ydiaq7mxqhfvuea",
+      "associated": {
+        "activitySubscription": {
+          "allowSubscriptions": "followers"
+        }
+      },
+      "labels": [],
+      "createdAt": "2025-01-27T18:24:50.543Z"
+    },
+    "record": {
+      "$type": "app.bsky.feed.post",
+      "createdAt": "2026-12-24T14:28:02.784Z",
+      "embed": {
+        "$type": "app.bsky.embed.images",
+        "images": [
+          {
+            "alt": "",
+            "aspectRatio": {
+              "height": 869,
+              "width": 651
+            },
+            "image": {
+              "$type": "blob",
+              "ref": {
+                "$link": "bafkreihsjjl4llyqffyientxe7etdwj2lecrn5vbzqmtwxnacilh7a3pfm"
+              },
+              "mimeType": "image/jpeg",
+              "size": 118202
+            }
+          },
+          {
+            "alt": "",
+            "aspectRatio": {
+              "height": 869,
+              "width": 651
+            },
+            "image": {
+              "$type": "blob",
+              "ref": {
+                "$link": "bafkreiertxwigissqwgzvxo2r5csc6pmgkeq2oxudi5wrfsjbwawwjprpq"
+              },
+              "mimeType": "image/jpeg",
+              "size": 143596
+            }
+          },
+          {
+            "alt": "",
+            "aspectRatio": {
+              "height": 869,
+              "width": 1159
+            },
+            "image": {
+              "$type": "blob",
+              "ref": {
+                "$link": "bafkreie5fottooksbnjag4lfy3hoe5z4x7ikvd3wsj622bdjpcxtab5jju"
+              },
+              "mimeType": "image/jpeg",
+              "size": 139702
+            }
+          },
+          {
+            "alt": "",
+            "aspectRatio": {
+              "height": 869,
+              "width": 1159
+            },
+            "image": {
+              "$type": "blob",
+              "ref": {
+                "$link": "bafkreidh24xtqhafqh5mdkzzzger5hlkzvgbnjzvgfv6xmuntllw3vuafu"
+              },
+              "mimeType": "image/jpeg",
+              "size": 175295
+            }
+          }
+        ]
+      },
+      "facets": [
+        {
+          "features": [
+            {
+              "$type": "app.bsky.richtext.facet#tag",
+              "tag": "MunichMakerLab"
+            }
+          ],
+          "index": {
+            "byteEnd": 217,
+            "byteStart": 202
+          }
+        },
+        {
+          "features": [
+            {
+              "$type": "app.bsky.richtext.facet#tag",
+              "tag": "KreativeQuartier"
+            }
+          ],
+          "index": {
+            "byteEnd": 235,
+            "byteStart": 218
+          }
+        },
+        {
+          "features": [
+            {
+              "$type": "app.bsky.richtext.facet#tag",
+              "tag": "Makerspace"
+            }
+          ],
+          "index": {
+            "byteEnd": 247,
+            "byteStart": 236
+          }
+        },
+        {
+          "features": [
+            {
+              "$type": "app.bsky.richtext.facet#tag",
+              "tag": "Weihnachten"
+            }
+          ],
+          "index": {
+            "byteEnd": 260,
+            "byteStart": 248
+          }
+        },
+        {
+          "features": [
+            {
+              "$type": "app.bsky.richtext.facet#tag",
+              "tag": "SantasWorkshop"
+            }
+          ],
+          "index": {
+            "byteEnd": 276,
+            "byteStart": 261
+          }
+        }
+      ],
+      "text": "This past advent season turned the MuMa Lab into Santa's Workshop! Members made gifts and decorations for this magical time. \nFrom all of us here at the Munich Maker Lab, we wish you a Merry Christmas!\n#MunichMakerLab #KreativeQuartier #Makerspace #Weihnachten #SantasWorkshop"
+    },
+    "embed": {
+      "images": [
+        {
+          "thumb": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:3zzd3bbybpcl53knpuubo23j/bafkreihsjjl4llyqffyientxe7etdwj2lecrn5vbzqmtwxnacilh7a3pfm",
+          "fullsize": "https://cdn.bsky.app/img/feed_fullsize/plain/did:plc:3zzd3bbybpcl53knpuubo23j/bafkreihsjjl4llyqffyientxe7etdwj2lecrn5vbzqmtwxnacilh7a3pfm",
+          "alt": "",
+          "aspectRatio": {
+            "height": 869,
+            "width": 651
+          }
+        },
+        {
+          "thumb": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:3zzd3bbybpcl53knpuubo23j/bafkreiertxwigissqwgzvxo2r5csc6pmgkeq2oxudi5wrfsjbwawwjprpq",
+          "fullsize": "https://cdn.bsky.app/img/feed_fullsize/plain/did:plc:3zzd3bbybpcl53knpuubo23j/bafkreiertxwigissqwgzvxo2r5csc6pmgkeq2oxudi5wrfsjbwawwjprpq",
+          "alt": "",
+          "aspectRatio": {
+            "height": 869,
+            "width": 651
+          }
+        },
+        {
+          "thumb": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:3zzd3bbybpcl53knpuubo23j/bafkreie5fottooksbnjag4lfy3hoe5z4x7ikvd3wsj622bdjpcxtab5jju",
+          "fullsize": "https://cdn.bsky.app/img/feed_fullsize/plain/did:plc:3zzd3bbybpcl53knpuubo23j/bafkreie5fottooksbnjag4lfy3hoe5z4x7ikvd3wsj622bdjpcxtab5jju",
+          "alt": "",
+          "aspectRatio": {
+            "height": 869,
+            "width": 1159
+          }
+        },
+        {
+          "thumb": "https://cdn.bsky.app/img/feed_thumbnail/plain/did:plc:3zzd3bbybpcl53knpuubo23j/bafkreidh24xtqhafqh5mdkzzzger5hlkzvgbnjzvgfv6xmuntllw3vuafu",
+          "fullsize": "https://cdn.bsky.app/img/feed_fullsize/plain/did:plc:3zzd3bbybpcl53knpuubo23j/bafkreidh24xtqhafqh5mdkzzzger5hlkzvgbnjzvgfv6xmuntllw3vuafu",
+          "alt": "",
+          "aspectRatio": {
+            "height": 869,
+            "width": 1159
+          }
+        }
+      ],
+      "$type": "app.bsky.embed.images#view"
+    },
+    "bookmarkCount": 0,
+    "replyCount": 0,
+    "repostCount": 0,
+    "likeCount": 0,
+    "quoteCount": 0,
+    "indexedAt": "2026-12-24T14:28:04.043Z",
+    "labels": []
+  }
+}

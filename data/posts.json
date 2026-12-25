@@ -1,5 +1,57 @@
 [
   {
+    "id": "mastodon-117841755168039556",
+    "published_at": "2026-12-24T14:28:02.784000Z",
+    "updated_at": "2026-12-24T14:28:04.866000Z",
+    "text": "This past advent season turned the MuMa Lab into Santa's Workshop! Members made gifts and decorations for this magical time. From all of us here at the Munich Maker Lab, we wish you a Merry Christmas!#MunichMakerLab #KreativeQuartier #Makerspace #Weihnachten #SantasWorkshop",
+    "html": "<p>This past advent season turned the MuMa Lab into Santa&#39;s Workshop! Members made gifts and decorations for this magical time. <br />From all of us here at the Munich Maker Lab, we wish you a Merry Christmas!<br /><a href=\"https://chaos.social/tags/MunichMakerLab\" class=\"mention hashtag\" rel=\"tag\">#<span>MunichMakerLab</span></a> <a href=\"https://chaos.social/tags/KreativeQuartier\" class=\"mention hashtag\" rel=\"tag\">#<span>KreativeQuartier</span></a> <a href=\"https://chaos.social/tags/Makerspace\" class=\"mention hashtag\" rel=\"tag\">#<span>Makerspace</span></a> <a href=\"https://chaos.social/tags/Weihnachten\" class=\"mention hashtag\" rel=\"tag\">#<span>Weihnachten</span></a> <a href=\"https://chaos.social/tags/SantasWorkshop\" class=\"mention hashtag\" rel=\"tag\">#<span>SantasWorkshop</span></a></p>",
+    "sources": [
+      {
+        "platform": "mastodon",
+        "id": "117841755168039556",
+        "url": "https://chaos.social/@munichmakerlab/117841755168039556"
+      },
+      {
+        "platform": "bluesky",
+        "id": "3n5gc3xnwju25",
+        "url": "https://bsky.app/profile/munichmakerlab.bsky.social/post/3n5gc3xnwju25"
+      }
+    ],
+    "media": [
+      {
+        "type": "image",
+        "url": "https://posts.munichmakerlab.de/media/mastodon-117841755168039556/00.jpeg",
+        "original_url": "https://assets.chaos.social/media_attachments/files/117/841/755/073/199/847/original/7eb783b52d53d182.jpeg",
+        "alt": null
+      },
+      {
+        "type": "image",
+        "url": "https://posts.munichmakerlab.de/media/mastodon-117841755168039556/01.jpeg",
+        "original_url": "https://assets.chaos.social/media_attachments/files/117/841/755/076/475/047/original/ae4d2f7d26abe04e.jpeg",
+        "alt": null
+      },
+      {
+        "type": "image",
+        "url": "https://posts.munichmakerlab.de/media/mastodon-117841755168039556/02.jpeg",
+        "original_url": "https://assets.chaos.social/media_attachments/files/117/841/755/062/213/100/original/903bc056a789b24a.jpeg",
+        "alt": null
+      },
+      {
+        "type": "image",
+        "url": "https://posts.munichmakerlab.de/media/mastodon-117841755168039556/03.jpeg",
+        "original_url": "https://assets.chaos.social/media_attachments/files/117/841/755/082/883/629/original/e2327a70ee813d77.jpeg",
+        "alt": null
+      }
+    ],
+    "tags": [
+      "munichmakerlab",
+      "kreativequartier",
+      "makerspace",
+      "weihnachten",
+      "santasworkshop"
+    ]
+  },
+  {
     "id": "mastodon-117824075527961950",
     "published_at": "2026-12-21T11:31:53.187000Z",
     "updated_at": "2026-12-21T11:31:54.969000Z",

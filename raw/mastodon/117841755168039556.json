@@ -1,0 +1,211 @@
+{
+  "id": "117841755168039556",
+  "created_at": "2026-12-24T14:28:04.866Z",
+  "in_reply_to_id": null,
+  "in_reply_to_account_id": null,
+  "sensitive": false,
+  "spoiler_text": "",
+  "visibility": "public",
+  "language": "en",
+  "uri": "https://chaos.social/users/munichmakerlab/statuses/117841755168039556",
+  "url": "https://chaos.social/@munichmakerlab/117841755168039556",
+  "replies_count": 0,
+  "reblogs_count": 0,
+  "favourites_count": 3,
+  "quotes_count": 0,
+  "edited_at": null,
+  "content": "<p>This past advent season turned the MuMa Lab into Santa&#39;s Workshop! Members made gifts and decorations for this magical time. <br />From all of us here at the Munich Maker Lab, we wish you a Merry Christmas!<br /><a href=\"https://chaos.social/tags/MunichMakerLab\" class=\"mention hashtag\" rel=\"tag\">#<span>MunichMakerLab</span></a> <a href=\"https://chaos.social/tags/KreativeQuartier\" class=\"mention hashtag\" rel=\"tag\">#<span>KreativeQuartier</span></a> <a href=\"https://chaos.social/tags/Makerspace\" class=\"mention hashtag\" rel=\"tag\">#<span>Makerspace</span></a> <a href=\"https://chaos.social/tags/Weihnachten\" class=\"mention hashtag\" rel=\"tag\">#<span>Weihnachten</span></a> <a href=\"https://chaos.social/tags/SantasWorkshop\" class=\"mention hashtag\" rel=\"tag\">#<span>SantasWorkshop</span></a></p>",
+  "reblog": null,
+  "application": {
+    "name": "Buffer",
+    "website": "https://buffer.com"
+  },
+  "account": {
+    "id": "111578979164883551",
+    "username": "munichmakerlab",
+    "acct": "munichmakerlab",
+    "display_name": "Munich Maker Lab e.V.",
+    "locked": false,
+    "bot": false,
+    "discoverable": true,
+    "indexable": true,
+    "group": false,
+    "created_at": "2023-12-14T00:00:00.000Z",
+    "note": "",
+    "url": "https://chaos.social/@munichmakerlab",
+    "uri": "https://chaos.social/users/munichmakerlab",
+    "avatar": "https://assets.chaos.social/accounts/avatars/111/578/979/164/883/551/original/dfe4e7379752954d.png",
+    "avatar_static": "https://assets.chaos.social/accounts/avatars/111/578/979/164/883/551/original/dfe4e7379752954d.png",
+    "avatar_description": "",
+    "header": "https://assets.chaos.social/accounts/headers/111/578/979/164/883/551/original/5a2df68a7b6e77dc.jpg",
+    "header_static": "https://assets.chaos.social/accounts/headers/111/578/979/164/883/551/original/5a2df68a7b6e77dc.jpg",
+    "header_description": "",
+    "followers_count": 221,
+    "following_count": 11,
+    "statuses_count": 162,
+    "last_status_at": "2026-12-24",
+    "hide_collections": false,
+    "show_media": true,
+    "show_media_replies": true,
+    "show_featured": true,
+    "noindex": false,
+    "feature_approval": {
+      "automatic": [
+        "public"
+      ],
+      "manual": [],
+      "current_user": "denied"
+    },
+    "emojis": [],
+    "roles": [],
+    "fields": [
+      {
+        "name": "Website",
+        "value": "<a href=\"https://munichmakerlab.de\" target=\"_blank\" rel=\"nofollow noopener me\" translate=\"no\"><span class=\"invisible\">https://</span><span class=\"\">munichmakerlab.de</span><span class=\"invisible\"></span></a>",
+        "verified_at": "2024-04-02T08:21:25.228+00:00"
+      },
+      {
+        "name": "Wiki",
+        "value": "<a href=\"https://wiki.munichmakerlab.de\" target=\"_blank\" rel=\"nofollow noopener me\" translate=\"no\"><span class=\"invisible\">https://</span><span class=\"\">wiki.munichmakerlab.de</span><span class=\"invisible\"></span></a>",
+        "verified_at": null
+      }
+    ]
+  },
+  "media_attachments": [
+    {
+      "id": "117841755073199847",
+      "type": "image",
+      "url": "https://assets.chaos.social/media_attachments/files/117/841/755/073/199/847/original/7eb783b52d53d182.jpeg",
+      "preview_url": "https://assets.chaos.social/media_attachments/files/117/841/755/073/199/847/small/7eb783b52d53d182.jpeg",
+      "remote_url": null,
+      "preview_remote_url": null,
+      "text_url": null,
+      "meta": {
+        "original": {
+          "width": 651,
+          "height": 869,
+          "size": "651x869",
+          "aspect": 0.7491369390103567
+        },
+        "small": {
+          "width": 415,
+          "height": 554,
+          "size": "415x554",
+          "aspect": 0.7490974729241877
+        }
+      },
+      "description": null,
+      "blurhash": "UFD]I{rpE1IVE2S5%2oJ4ToftRS4TeM|iwt6"
+    },
+    {
+      "id": "117841755076475047",
+      "type": "image",
+      "url": "https://assets.chaos.social/media_attachments/files/117/841/755/076/475/047/original/ae4d2f7d26abe04e.jpeg",
+      "preview_url": "https://assets.chaos.social/media_attachments/files/117/841/755/076/475/047/small/ae4d2f7d26abe04e.jpeg",
+      "remote_url": null,
+      "preview_remote_url": null,
+      "text_url": null,
+      "meta": {
+        "original": {
+          "width": 651,
+          "height": 869,
+          "size": "651x869",
+          "aspect": 0.7491369390103567
+        },
+        "small": {
+          "width": 415,
+          "height": 554,
+          "size": "415x554",
+          "aspect": 0.7490974729241877
+        }
+      },
+      "description": null,
+      "blurhash": "UICP*8D%M{%M~pRiD%-:_1IUIVxu%NM|NFt7"
+    },
+    {
+      "id": "117841755062213100",
+      "type": "image",
+      "url": "https://assets.chaos.social/media_attachments/files/117/841/755/062/213/100/original/903bc056a789b24a.jpeg",
+      "preview_url": "https://assets.chaos.social/media_attachments/files/117/841/755/062/213/100/small/903bc056a789b24a.jpeg",
+      "remote_url": null,
+      "preview_remote_url": null,
+      "text_url": null,
+      "meta": {
+        "original": {
+          "width": 1159,
+          "height": 869,
+          "size": "1159x869",
+          "aspect": 1.333716915995397
+        },
+        "small": {
+          "width": 554,
+          "height": 415,
+          "size": "554x415",
+          "aspect": 1.3349397590361445
+        }
+      },
+      "description": null,
+      "blurhash": "UKF5]a4:D*ofx^%NM{js0L$z%1NerrRjMxxu"
+    },
+    {
+      "id": "117841755082883629",
+      "type": "image",
+      "url": "https://assets.chaos.social/media_attachments/files/117/841/755/082/883/629/original/e2327a70ee813d77.jpeg",
+      "preview_url": "https://assets.chaos.social/media_attachments/files/117/841/755/082/883/629/small/e2327a70ee813d77.jpeg",
+      "remote_url": null,
+      "preview_remote_url": null,
+      "text_url": null,
+      "meta": {
+        "original": {
+          "width": 1159,
+          "height": 869,
+          "size": "1159x869",
+          "aspect": 1.333716915995397
+        },
+        "small": {
+          "width": 554,
+          "height": 415,
+          "size": "554x415",
+          "aspect": 1.3349397590361445
+        }
+      },
+      "description": null,
+      "blurhash": "UFGa^3D4smE1DjJ.-pnh0fTxE1$*-UIU-p%L"
+    }
+  ],
+  "mentions": [],
+  "tags": [
+    {
+      "name": "munichmakerlab",
+      "url": "https://chaos.social/tags/munichmakerlab"
+    },
+    {
+      "name": "kreativequartier",
+      "url": "https://chaos.social/tags/kreativequartier"
+    },
+    {
+      "name": "makerspace",
+      "url": "https://chaos.social/tags/makerspace"
+    },
+    {
+      "name": "weihnachten",
+      "url": "https://chaos.social/tags/weihnachten"
+    },
+    {
+      "name": "santasworkshop",
+      "url": "https://chaos.social/tags/santasworkshop"
+    }
+  ],
+  "emojis": [],
+  "tagged_collections": [],
+  "quote": null,
+  "card": null,
+  "poll": null,
+  "quote_approval": {
+    "automatic": [
+      "public"
+    ],
+    "manual": [],
+    "current_user": "denied"
+  }
+}
